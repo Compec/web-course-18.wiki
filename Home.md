@@ -30,6 +30,7 @@ Bazı noktalardan eduroam setup wifi ağına bağlanmanız mümkün olmayabilir.
 * Angular üzerinde JS frameworklerinin işlevine yönelik örnek kod gösterme
 Derste yazdığımız kodu bu repoda bulabilirsiniz.
 [Drive Linki](https://drive.google.com/open?id=1q-uEpXG04fbsdMj4Uaj1V4CTI7wHr89s)
+
 [CodePen Linki](https://codepen.io/kemaltulum/pen/xyRwEp)
 
            
