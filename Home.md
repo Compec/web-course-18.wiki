@@ -28,9 +28,8 @@ Bazı noktalardan eduroam setup wifi ağına bağlanmanız mümkün olmayabilir.
 ### Hafta 1
 * Temel web kavramları ile HTML, CSS, JS nedir, birlikte nasıl ve amaçlarla kullanılırlar? Örnek üzerinden anlatımı.
 * Angular üzerinde JS frameworklerinin işlevine yönelik örnek kod gösterme
-Derste yazdığımız kodu bu repoda bulabilirsiniz.
-[Drive Linki](https://drive.google.com/open?id=1q-uEpXG04fbsdMj4Uaj1V4CTI7wHr89s)
-
-[CodePen Linki](https://codepen.io/kemaltulum/pen/xyRwEp)
+* Derste yazdığımız kodu bu repoda bulabilirsiniz.
+* [Drive Linki](https://drive.google.com/open?id=1q-uEpXG04fbsdMj4Uaj1V4CTI7wHr89s)
+* [CodePen Linki](https://codepen.io/kemaltulum/pen/xyRwEp)
 
            
