@@ -32,4 +32,13 @@ Bazı noktalardan eduroam setup wifi ağına bağlanmanız mümkün olmayabilir.
 * [Drive Linki](https://drive.google.com/open?id=1q-uEpXG04fbsdMj4Uaj1V4CTI7wHr89s)
 * [CodePen Linki](https://codepen.io/kemaltulum/pen/xyRwEp)
 
+### Hafta 2
+* HTML temel kavramlar ve örnekler
+* CSS temel kavramlar ve örnekler
+* CSS Selector Egzersiz
+* CSS Position Pratik uygulama
+* Proje geliştirme
+  * todo-app
+  * instagram-clone
+
            
