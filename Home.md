@@ -3,6 +3,21 @@ Bu yıl web eğitimi iki aşamada gerçekleşecektir. İlk aşama Ekim ayında 4
 
 ## Temel Bilgiler
 
+### Eğitmen Hakkında
+* Kemal Tulum
+* Senior Cmpe Student
+* Organization Director at Compec
+* Having worked for three startups: Carla, SambaPos, Sociality
+* Projects created by myself on web development
+    * [bountechsummit.com](https://bountechsummit.com)
+    * [rentcarla.com](https://rentcarla.com)
+    * [compec.org](http://compec.org)
+    * [PlayIT](http://compec.boun.edu.tr/playit)
+    * [efounder.org](http://efounder.org)
+* Projects I am contributed on web development
+    * [sociality.io](https://sociality.io)
+    * [metrikapp.io](https://metrikapp.io)
+
 ### Web Eğitimi için Gerekli Programlar
 * Browser (Tarayıcı) tercihen Google Chrome. Derste Google Chrome üzerinden bazı uygulamalar yapıyor olacağız. Bunları diğer tarayıcılarla yapmanız mümkün ama küçük farklılıklar olacaktır.
 * Text Editor. [WebStorm](https://www.jetbrains.com/webstorm/download) (tercihen) veya [Visual Studio Code](https://code.visualstudio.com/download)
