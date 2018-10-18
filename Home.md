@@ -56,4 +56,10 @@ Bazı noktalardan eduroam setup wifi ağına bağlanmanız mümkün olmayabilir.
   * todo-app
   * instagram-clone
 
+### Hafta 3
+* CSS Positioning Strategies
+ * Float
+ * Flexbox
+ * 
+
            
