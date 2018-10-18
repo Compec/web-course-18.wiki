@@ -58,8 +58,12 @@ Bazı noktalardan eduroam setup wifi ağına bağlanmanız mümkün olmayabilir.
 
 ### Hafta 3
 * CSS Positioning Strategies
- * Float
- * Flexbox
- * 
+  * Float & Clearfix
+  * Flexbox
+* CSS Transitions
+* CSS Animations
+* Responsive Design
+* Sıfırdan LinkedIn profil sayfasının bir kısmının klonunu yapma
+* Zaman kalırsa efounder.org sitesi geliştirme
 
            
